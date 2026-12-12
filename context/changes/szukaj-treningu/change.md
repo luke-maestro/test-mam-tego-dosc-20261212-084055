@@ -92,3 +92,4 @@ archived_at: null
 ## Zatrzymania autopilota
 
 - czas: 2026-12-12 08:44 · krok: implement · powód: odmowa uprawnień: Bash: git add context/changes/szukaj-treningu/plan.md context/changes/szukaj-treningu/change.md && git commit -m "docs(szukaj-treningu): plan" -m "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"; Bash: sed -i 's/return szukany ? treningi.filter((t) => norm(t.rodzaj) ===… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
+- czas: 2026-12-12 08:46 · krok: przygotowanie-wdrozenia · powód: otwarta sprawa bezpieczeństwa A w rejestrze ograniczeń context/foundation/limitations.md commitu 1e6a28f, który idzie dalej: D-001 Lista treningów bez logowania — Co odłożone: strona `/` pokazuje treningi Ani każdemu, kto zna adres produkcji, bo aplikacja nie ma kont ani logowania (wyciek danych uż… · zrobiono: — · skutek: —
