@@ -75,6 +75,6 @@ Filtr, formularz, zakodowanie wpisu, komunikat o braku wyników, test i starter 
 
 #### Automated
 
-- [x] 1.1 Filtr, formularz i testy szukania
-- [x] 1.2 Starter sprawdzenia na żywo szukaj
-- [x] 1.3 Wszystkie testy projektu
+- [x] 1.1 Filtr, formularz i testy szukania — c59dd76
+- [x] 1.2 Starter sprawdzenia na żywo szukaj — c59dd76
+- [x] 1.3 Wszystkie testy projektu — c59dd76
