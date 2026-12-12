@@ -81,3 +81,7 @@ archived_at: null
   - Rekomendacja: bez testu w przeglądarce — pole szukania to zwykły formularz, a test w Chromium dołożyłby zależność ponad cel prostoty.
   - Pytanie: czy kawałek ma zostać bez testu układu w przeglądarce?
   - Odpowiedź do zatwierdzenia: „tak” przyjmuje rekomendację
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-12 08:44 · krok: implement · powód: odmowa uprawnień: Bash: git add context/changes/szukaj-treningu/plan.md context/changes/szukaj-treningu/change.md && git commit -m "docs(szukaj-treningu): plan" -m "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"; Bash: sed -i 's/return szukany ? treningi.filter((t) => norm(t.rodzaj) ===… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
