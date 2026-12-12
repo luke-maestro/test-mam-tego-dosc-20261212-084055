@@ -1,7 +1,7 @@
 ---
 change_id: szukaj-treningu
 title: Ania szuka treningu po rodzaju w polu szukania na stronie
-status: implemented
+status: impl_reviewed
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null
@@ -81,6 +81,13 @@ archived_at: null
   - Rekomendacja: bez testu w przeglądarce — pole szukania to zwykły formularz, a test w Chromium dołożyłby zależność ponad cel prostoty.
   - Pytanie: czy kawałek ma zostać bez testu układu w przeglądarce?
   - Odpowiedź do zatwierdzenia: „tak” przyjmuje rekomendację
+
+## Decyzje triage
+
+### context/changes/szukaj-treningu/reviews/impl-review.md
+
+- F1 — Powód „nie przeszło” w starterze mówi tylko o statusie HTTP (OBSERVATION, narzedzia/na_zywo_szukaj.js:26): AUTO-SKIP (styl): to tylko opis powodu w pliku wyniku startera, bo wynik „nie przeszło” przy statusie 200 jest poprawny, a kryterium C5 i normalne używanie strony nie zależą od brzmienia tego opisu.
+- F2 — brak reguły: rodzaj z samych spacji (OBSERVATION, src/index.js): AUTO-SKIP (przypadek szczególny): wpis z samych spacji to przypadek brzegowy spoza scenariusza człowieka, kryteriów C1–C6 i „Chroni przed”. Kod traktuje go jak pusty rodzaj (wszystkie treningi), co mieści się w C1, a ewentualną regułę recenzent zostawia osobnej zmianie.
 
 ## Zatrzymania autopilota
 
